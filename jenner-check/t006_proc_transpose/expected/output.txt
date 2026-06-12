@@ -1,0 +1,22 @@
+                                  Transposed class data (Height and Weight by student)                                  
+
+_NAME_  AMIR  BETHANY  CARLOS  DIANA  ETHAN  FIONA  GEORGE  HANNAH  IVAN  JULIA  KEVIN  LILY  MARCO  NADIA  OSCAR  PRIYA  QUINN  ROSA  SAMUEL
+Height  61.2     63.8    58.5     53     68   60.5    65.5      57  55.8     64   70.5    62   59.3   61.8   67.2   55.5     63  52.5      66
+Weight    95      105      88   62.5    130     92     115      78    72    108    145  97.5     85     93    128     75    100    58     120
+
+                                           Transposed class data by age group                                           
+
+AGE  _NAME_  DIANA  IVAN  ROSA  CARLOS  HANNAH  MARCO  PRIYA  AMIR  FIONA  NADIA  QUINN  BETHANY  GEORGE  LILY  SAMUEL  ETHAN  JULIA  OSCAR  KEVIN
+ 11  Height     53  55.8  52.5       .       .      .      .     .      .      .      .        .       .     .       .      .      .      .      .
+ 11  Weight   62.5    72    58       .       .      .      .     .      .      .      .        .       .     .       .      .      .      .      .
+ 12  Height      .     .     .    58.5      57   59.3   55.5     .      .      .      .        .       .     .       .      .      .      .      .
+ 12  Weight      .     .     .      88      78     85     75     .      .      .      .        .       .     .       .      .      .      .      .
+ 13  Height      .     .     .       .       .      .      .  61.2   60.5   61.8     63        .       .     .       .      .      .      .      .
+ 13  Weight      .     .     .       .       .      .      .    95     92     93    100        .       .     .       .      .      .      .      .
+ 14  Height      .     .     .       .       .      .      .     .      .      .      .     63.8    65.5    62      66      .      .      .      .
+ 14  Weight      .     .     .       .       .      .      .     .      .      .      .      105     115  97.5     120      .      .      .      .
+ 15  Height      .     .     .       .       .      .      .     .      .      .      .        .       .     .       .     68     64   67.2      .
+ 15  Weight      .     .     .       .       .      .      .     .      .      .      .        .       .     .       .    130    108    128      .
+
+... 2 more observations (showing 10 of 12)
+

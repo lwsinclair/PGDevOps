@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_retirement_forecast",
+  "source_file": "PG2.sas",
+  "source_blob_sha": "eb5201a20e88879135cfed1b981aff383b51898e",
+  "source_commit": "07d180e8dc89a7e9ecb7f20b0927c917cdcd7525",
+  "tier": "real_data",
+  "notes": "Nested DO loop: outer iterates 6 years of $10k deposits, inner applies quarterly compounding at 7.5%; PROC PRINT with dollar format"
+}

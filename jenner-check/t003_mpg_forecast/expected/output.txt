@@ -1,0 +1,18 @@
+                                   Projected Fuel Efficiency with 3% Annual Increase                                    
+
+
+  Obs   MAKE           MODEL  YEAR   MPG
+-----  -----  --------------  ----  ----
+    1  Acura  MDX                1  20.6
+    2  Acura  MDX                2  20.6
+    3  Acura  MDX                3  20.6
+    4  Acura  MDX                4  20.6
+    5  Acura  MDX                5  20.6
+    6  Acura  RSX Type S 2dr     1  28.3
+    7  Acura  RSX Type S 2dr     2  28.3
+    8  Acura  RSX Type S 2dr     3  28.3
+    9  Acura  RSX Type S 2dr     4  28.3
+   10  Acura  RSX Type S 2dr     5  28.3
+
+... 50 more observations (showing 10 of 60)
+

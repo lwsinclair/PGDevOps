@@ -1,0 +1,10 @@
+                                                   The FREQ Procedure
+
+                                          Cumulative    Cumulative
+car_category    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------
+basic                   8     66.67            8        66.67
+premium                 4     33.33           12       100.00
+
+No observations in dataset.
+

@@ -1,0 +1,21 @@
+                                              Iterative DO loop (1 to 10)                                               
+
+ I  LOS
+ 1   86
+ 2   26
+ 3   11
+ 4   10
+ 5   10
+ 6   12
+ 7   93
+ 8   91
+ 9   58
+10   57
+
+                                           List-based DO loop (Polish months)                                           
+
+MIESIAC  LOS
+Styczen   62
+Luty      11
+Marzec    78
+

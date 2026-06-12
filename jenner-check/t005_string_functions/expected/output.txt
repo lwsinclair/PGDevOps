@@ -1,0 +1,10 @@
+                                           String concatenation: CAT vs CATX                                            
+
+ IMIE    IMIE2  NAZWISKO              FULLNAME               FULLNAME3
+Kasia  Barbara  Kowalska  KasiaBarbaraKowalska  Kasia Barbara Kowalska
+
+                                          LENGTH functions after CALL MISSING                                           
+
+A  L1  L2  L3
+    0   0   0
+

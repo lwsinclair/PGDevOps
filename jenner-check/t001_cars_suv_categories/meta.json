@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_cars_suv_categories",
+  "source_file": "PG_1.sas",
+  "source_blob_sha": "3c51c581187d3950def88744496b0d384adc395e",
+  "source_commit": "07d180e8dc89a7e9ecb7f20b0927c917cdcd7525",
+  "tier": "real_data",
+  "notes": "Filters sashelp.cars SUVs under $30k, computes mpg_mean, categorizes by price tier; exercises DATA step WHERE, IF-THEN/ELSE, and PROC FREQ"
+}

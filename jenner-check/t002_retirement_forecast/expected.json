@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-06-12T14:10:53.959621Z",
+  "_captured_run_id": "r_019ebc29315e7122b173e345bd695d9b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote retirement (6 rows, 2 columns)"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

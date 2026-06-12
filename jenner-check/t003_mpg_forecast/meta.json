@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_mpg_forecast",
+  "source_file": "PG2.sas",
+  "source_blob_sha": "eb5201a20e88879135cfed1b981aff383b51898e",
+  "source_commit": "07d180e8dc89a7e9ecb7f20b0927c917cdcd7525",
+  "tier": "real_data",
+  "notes": "Projects 3% annual MPG improvement over 5 years using DO loop on sashelp.cars; PROC PRINT showing Make/Model/Year/MPG"
+}
